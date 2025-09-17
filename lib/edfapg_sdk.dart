@@ -14,6 +14,7 @@ export 'src/adapters/callbacks/CaptureResponseCallback.dart';
 export 'src/adapters/callbacks/CreditVoidResponseCallback.dart';
 export 'src/adapters/callbacks/TransactionStatusResponseCallback.dart';
 export 'src/adapters/callbacks/TransactionDetailsResponseCallback.dart';
+export 'src/adapters/callbacks/CardPayResponseCallback.dart';
 
 export 'src/request/EdfaPgCard.dart';
 export 'src/request/EdfaPgTestCards.dart';
